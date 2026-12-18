@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111111" />
+    <meta name="description" content="HANZELUX — Your Market. Your Rules. Discover trusted products from Pakistani sellers." />
+    <title>HANZELUX — Your Market. Your Rules.</title>
+    <link rel="icon" href="./assets/icon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#" aria-label="HANZELUX home"><span class="brand-mark">H</span>HANZE<span>LUX</span></a>
+      <form class="search" id="search-form" role="search">
+        <label class="sr-only" for="search-input">Search products</label>
+        <input id="search-input" type="search" placeholder="Search products, brands and more" autocomplete="off" />
+        <button aria-label="Search" type="submit">⌕</button>
+      </form>
+      <nav class="header-actions" aria-label="Main navigation">
+        <button class="text-button" id="account-button" type="button">Sign in</button>
+        <button class="icon-button cart-button" id="cart-button" type="button" aria-label="Open shopping cart">♧<span class="cart-count" id="cart-count">0</span></button>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">PAKISTAN'S MARKETPLACE</p>
+          <h1>Your Market.<br /><span>Your Rules.</span></h1>
+          <p>Discover the things you love, from sellers you can trust.</p>
+          <a class="button button-orange" href="#shop">Explore the marketplace <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <span class="hero-orbit orbit-one"></span><span class="hero-orbit orbit-two"></span>
+          <div class="hero-emblem"><span>H</span><i>✦</i></div>
+          <div class="hero-label">HANZE<span>LUX</span><small>SHOP SMART. LIVE BETTER.</small></div>
+          <div class="hero-glow"></div>
+        </div>
+      </section>
+
+      <section class="benefits" aria-label="Marketplace benefits">
+        <div><span class="benefit-icon">✓</span><span><b>Trusted marketplace</b><small>Quality picks, local sellers</small></span></div>
+        <div><span class="benefit-icon">↗</span><span><b>Delivery across Pakistan</b><small>From Karachi to the north</small></span></div>
+        <div><span class="benefit-icon">₨</span><span><b>Cash on delivery</b><small>Pay when it arrives</small></span></div>
+      </section>
+
+      <section class="section categories-section" id="categories">
+        <div class="section-heading"><div><p class="eyebrow">FIND YOUR NEXT FAVORITE</p><h2>Shop by category</h2></div><a href="#shop" class="subtle-link">View all products <span>→</span></a></div>
+        <div class="category-list" id="category-list" aria-label="Product categories"></div>
+      </section>
+
+      <section class="section products-section" id="shop">
+        <div class="section-heading"><div><p class="eyebrow">CURATED FOR YOU</p><h2 id="products-heading">Popular right now</h2></div>
+          <label class="sort-control">Sort by <select id="sort-select"><option value="newest">Latest</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option></select></label>
+        </div>
+        <div id="connection-notice" class="notice" hidden></div>
+        <div class="product-grid" id="product-grid" aria-live="polite"></div>
+        <div class="empty-state" id="empty-state" hidden><span>✦</span><h3>No products found</h3><p>Try another search or choose a different category.</p><button class="text-button" id="clear-filters" type="button">Clear filters</button></div>
+      </section>
+
+      <section class="seller-banner">
+        <div><p class="eyebrow">GROW WITH HANZELUX</p><h2>Have something great to sell?</h2><p>Open your store and reach customers across Pakistan.</p></div>
+        <button class="button button-outline" id="seller-button" type="button">Become a seller <span aria-hidden="true">→</span></button>
+      </section>
+
+      <section class="legal-section" id="about"><p class="eyebrow">OUR MARKETPLACE</p><h2>About HANZELUX</h2><p>HANZELUX brings independent sellers and curious shoppers together in one place. Our goal is a clear, convenient marketplace experience for customers across Pakistan—grounded in useful product information, seller accountability and straightforward cash-on-delivery checkout.</p></section>
+      <section class="legal-section" id="contact"><p class="eyebrow">WE'RE HERE TO HELP</p><h2>Contact us</h2><p>For order, seller or account support, contact the HANZELUX marketplace team. A verified support address and response hours should be added in marketplace settings before public launch.</p></section>
+      <section class="legal-section" id="privacy"><p class="eyebrow">YOUR INFORMATION</p><h2>Privacy policy</h2><p>HANZELUX uses account details, delivery information and order activity to provide marketplace services, protect accounts and fulfill orders. Data is stored in the configured Supabase project and is accessible according to account role and database access policies. Do not enter payment-card details; online card payments are not supported. This initial policy is a draft and must be reviewed and completed with the operator's contact details and applicable legal requirements before launch.</p></section>
+      <section class="legal-section" id="terms"><p class="eyebrow">MARKETPLACE TERMS</p><h2>Terms and conditions</h2><p>Customers are responsible for accurate account and delivery details and may pay for eligible orders by cash on delivery. Sellers must provide accurate listings, maintain available stock and fulfill accepted orders. Listings and seller applications may require marketplace review. Refunds, cancellations, delivery timelines, dispute handling and seller commission terms must be published by the marketplace owner before taking live orders. These starter terms are not legal advice and require review before launch.</p></section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-brand"><a class="brand" href="#"><span class="brand-mark">H</span>HANZE<span>LUX</span></a><p>Your Market. Your Rules.</p></div>
+      <div class="footer-links"><a href="#about">About</a><a href="#contact">Contact</a><a href="#privacy">Privacy</a><a href="#terms">Terms</a><button id="install-button" type="button" hidden>Install app</button></div>
+      <p class="copyright">© <span id="year"></span> HANZELUX. Made for Pakistan.</p>
+    </footer>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <a href="#" class="active"><span>⌂</span>Home</a><a href="#categories"><span>▦</span>Categories</a><a href="#shop"><span>⌕</span>Shop</a>
+      <button id="mobile-cart-button" type="button"><span>♧<i id="mobile-cart-count">0</i></span>Cart</button><button id="mobile-account-button" type="button"><span>♙</span>Account</button>
+    </nav>
+
+    <dialog id="auth-dialog" class="dialog">
+      <form method="dialog" class="dialog-close-form"><button class="close-button" aria-label="Close">×</button></form>
+      <p class="eyebrow">WELCOME TO HANZELUX</p><h2 id="auth-title">Sign in</h2>
+      <form id="auth-form" class="stack-form">
+        <label id="name-field" hidden>Full name<input name="name" autocomplete="name" /></label>
+        <label>Email address<input name="email" type="email" required autocomplete="email" /></label>
+        <label>Password<input name="password" type="password" required minlength="8" autocomplete="current-password" /></label>
+        <button class="button button-orange" id="auth-submit" type="submit">Sign in</button>
+      </form>
+      <p class="form-message" id="auth-message" role="status"></p>
+      <button class="switch-button" id="auth-switch" type="button">New here? Create an account</button>
+    </dialog>
+
+    <dialog id="product-dialog" class="dialog product-dialog"><form method="dialog" class="dialog-close-form"><button class="close-button" aria-label="Close">×</button></form><div id="product-detail"></div></dialog>
+
+    <dialog id="cart-dialog" class="dialog cart-dialog">
+      <form method="dialog" class="dialog-close-form"><button class="close-button" aria-label="Close">×</button></form>
+      <p class="eyebrow">YOUR BAG</p><h2>Shopping cart</h2>
+      <div id="cart-lines" class="cart-lines"></div><div class="cart-total"><span>Subtotal</span><b id="cart-total">₨ 0</b></div>
+      <form id="checkout-form" class="stack-form checkout-form">
+        <h3>Delivery address</h3>
+        <label>Recipient name<input name="recipient" required autocomplete="name" /></label>
+        <label>Phone number<input name="phone" required autocomplete="tel" /></label>
+        <label>Street address<input name="line1" required autocomplete="street-address" /></label>
+        <div class="form-row"><label>City<input name="city" required autocomplete="address-level2" /></label><label>Province<input name="province" required autocomplete="address-level1" /></label></div>
+        <label>Postal code<input name="postal_code" autocomplete="postal-code" /></label>
+        <button class="button button-orange" type="submit">Place COD order</button>
+        <p class="form-message" id="checkout-message" role="status"></p>
+      </form>
+      <p class="cart-footnote">Cash on delivery · Prices in Pakistani Rupees</p>
+    </dialog>
+
+    <dialog id="seller-dialog" class="dialog">
+      <form method="dialog" class="dialog-close-form"><button class="close-button" aria-label="Close">×</button></form>
+      <p class="eyebrow">SELL ON HANZELUX</p><h2>Tell us about your store</h2>
+      <form id="seller-form" class="stack-form">
+        <label>Store name<input name="store_name" required /></label><label>What will you sell?<textarea name="description" rows="3" required></textarea></label>
+        <button class="button button-orange" type="submit">Submit application</button>
+      </form><p class="form-message" id="seller-message" role="status"></p>
+    </dialog>
+
+    <script src="./config.js"></script>
+    <script src="./app.js" defer></script>
+  </body>
+</html>
